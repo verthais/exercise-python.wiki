@@ -55,3 +55,11 @@ We can use the `parse_dates` parameter of the `pd.read_csv()` function to guide 
                      relativedelta(months=-3))
 ```
 
+## NumPy for pandas
+
+Numerical Python (NumPy) is an open source Python library for scientific computing. NumPy provides a host of features that allow a Python programmer to work with high-performance arrays and matrices. NumPy arrays are stored more efficiently than Python lists and allow mathematical operations to be vectorized, which results in significantly higher performance than with looping constructs in Python.
+
+NumPy arrays are n-dimensional, but for purposes of pandas, we will be most interested in one- and two-dimensional arrays. This is because the pandas `Series` and `DataFrame` objects operate similarly to one-and two-dimensional arrays, respectively.
+
+
+
