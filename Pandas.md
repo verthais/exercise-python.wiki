@@ -61,5 +61,65 @@ Numerical Python (NumPy) is an open source Python library for scientific computi
 
 NumPy arrays are n-dimensional, but for purposes of pandas, we will be most interested in one- and two-dimensional arrays. This is because the pandas `Series` and `DataFrame` objects operate similarly to one-and two-dimensional arrays, respectively.
 
+```
+   # now lets do this with a numpy array
+   array_to_square = np.arange(0, 100000)
+   # and time using a vectorized operation
+   %timeit array_to_square ** 2
+```
+
+### NumPy Array useful functions
+
+- `np.size(arr)`
+- `arr.dtype`
+- `np.zeros(5, dtype=int)`
+- `np.arange(start, end, step)`
+- `arr1 {op} arr2` where `op` in `*, +, -, /, <, ...`
+- `arr[begin:start:step]`
+- `arr.reshape(x,y)`
+- `arr.mean()`
+- `arr.std()`
+- `arr.var()`
+- `arr.sum()`
+- `arr.prod()`
+- `arr.cumsum()`
+- `arr.sumprod()`
+- `arr.ndim`
+
+## The Series Object
+
+Importing pandas into your application is simple. The following code is a fairly standard convention that is used:
+
+```
+   import numpy as np
+   import pandas as pd
+```
+
+Reindexing
+
+```
+   s = pd.Series(np.random.randn(5))
+   s.index = ['a', 'b', 'c', 'd', 'e']
+```
+
+## The DataFrame Object
+
+To use a DataFrame we first need to import pandas and set some options for output.
+
+```
+   # reference NumPy and pandas
+   import numpy as np
+   import pandas as pd
+
+   # Set some pandas options
+   pd.set_option('display.notebook_repr_html', False)
+   pd.set_option('display.max_columns', 10)
+   pd.set_option('display.max_rows', 10)
+
+   # create a DataFrame from a 2-d ndarray
+   pd.DataFrame(np.array([[10, 11], [20, 21]]))
+```
+
+
 
 
