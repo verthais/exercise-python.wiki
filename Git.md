@@ -87,4 +87,5 @@ with aliasies
 	git rerere forget {file-name}
 	
 
-https://www.pluralsight.com/courses/git-advanced-tips-tricks
+[conference talk](https://www.youtube.com/watch?v=uFrPgUjv_Y8)
+[course](https://www.pluralsight.com/courses/git-advanced-tips-tricks)
