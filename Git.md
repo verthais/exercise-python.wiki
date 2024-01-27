@@ -87,5 +87,10 @@ with aliasies
 	git rerere forget {file-name}
 	
 
+## Useful flags
+
+        git commit -am 'message'
+        git commit --amend --not-edit
+
 [conference talk](https://www.youtube.com/watch?v=uFrPgUjv_Y8)
 [course](https://www.pluralsight.com/courses/git-advanced-tips-tricks)
