@@ -45,6 +45,7 @@ Search by function name
 This will squash staged changes to commit {sha}
 
     git commit --fixup {sha}
+    git rebase --interactive --autosquash {sha}~1
 
     git rebase --interactive --root
 
